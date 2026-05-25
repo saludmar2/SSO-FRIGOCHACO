@@ -1,0 +1,6 @@
+{
+  "name": "Frigochaco - SSO y Salud Ocupacional",
+  "description": "Sistema de registro diario de actividades, desvíos de seguridad y salud ocupacional para Frigochaco, accesible desde cualquier dispositivo.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

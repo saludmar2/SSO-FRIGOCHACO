@@ -1,0 +1,5231 @@
+[
+  {
+    "legajo": "16",
+    "nombre": "Miguel Angel",
+    "apellido": "Rotela",
+    "cedula": "3846693",
+    "fechaIngreso": "2020-07-02",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "77",
+    "nombre": "Evelin Romina",
+    "apellido": "Araujo Ortiz",
+    "cedula": "7353475",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "122",
+    "nombre": "Carlos Ramon",
+    "apellido": "Leguizamon Ramirez",
+    "cedula": "6572893",
+    "fechaIngreso": "2020-07-02",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "201",
+    "nombre": "Maria Ester",
+    "apellido": "Baez Garay",
+    "cedula": "4566461",
+    "fechaIngreso": "2025-12-02",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "323",
+    "nombre": "Cesar Agustin",
+    "apellido": "Barrios Torales",
+    "cedula": "5761080",
+    "fechaIngreso": "2018-12-19",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "420",
+    "nombre": "Mirian Concepcion",
+    "apellido": "Bogado de Rodriguez",
+    "cedula": "1118379",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "429",
+    "nombre": "Vanesa Elizabeth",
+    "apellido": "Isasi Adorno",
+    "cedula": "4789108",
+    "fechaIngreso": "2024-10-01",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "454",
+    "nombre": "Gloria",
+    "apellido": "Rolon Ramirez",
+    "cedula": "6745302",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "474",
+    "nombre": "Yamina Guadalupe",
+    "apellido": "Ojeda Bogado",
+    "cedula": "5751131",
+    "fechaIngreso": "2019-11-11",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "476",
+    "nombre": "Silvio Concepcion",
+    "apellido": "Candia Galeano",
+    "cedula": "2381079",
+    "fechaIngreso": "2020-02-18",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "498",
+    "nombre": "Eber Ignacio",
+    "apellido": "Romero Bordon",
+    "cedula": "7833623",
+    "fechaIngreso": "2022-07-25",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "569",
+    "nombre": "Ana Cristina",
+    "apellido": "Ovelar Romero",
+    "cedula": "6715489",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Comedor",
+    "grupo": "10"
+  },
+  {
+    "legajo": "6",
+    "nombre": "Victor Silvio",
+    "apellido": "Cabral Coronel",
+    "cedula": "3226486",
+    "fechaIngreso": "2019-08-28",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "7",
+    "nombre": "Jorge",
+    "apellido": "Ferreira Oheler",
+    "cedula": "4779594",
+    "fechaIngreso": "2019-08-16",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "14",
+    "nombre": "Luis",
+    "apellido": "Ortega Romero",
+    "cedula": "5907907",
+    "fechaIngreso": "2022-10-21",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "17",
+    "nombre": "Yovani Francisco",
+    "apellido": "Lugo Ferreira",
+    "cedula": "5441340",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "19",
+    "nombre": "Cristino",
+    "apellido": "Morel",
+    "cedula": "5087902",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "27",
+    "nombre": "Ruben",
+    "apellido": "Ramirez Britez",
+    "cedula": "3524777",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "33",
+    "nombre": "Jose Javier",
+    "apellido": "Flores",
+    "cedula": "2214662",
+    "fechaIngreso": "2020-07-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "46",
+    "nombre": "Ruben",
+    "apellido": "Gimenez Martinez",
+    "cedula": "2112080",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "49",
+    "nombre": "Javier Ulises",
+    "apellido": "Villalba Vera",
+    "cedula": "3679496",
+    "fechaIngreso": "2018-11-16",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "52",
+    "nombre": "Erenio",
+    "apellido": "Cabrera",
+    "cedula": "2917962",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "56",
+    "nombre": "Jorge Daniel",
+    "apellido": "Cañete Nuñez",
+    "cedula": "4916838",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "62",
+    "nombre": "Fernando Ariel",
+    "apellido": "Jara Martinez",
+    "cedula": "6661695",
+    "fechaIngreso": "2024-03-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "63",
+    "nombre": "Paulino",
+    "apellido": "Ferreira Mendez",
+    "cedula": "3900316",
+    "fechaIngreso": "2024-03-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "64",
+    "nombre": "Claudio",
+    "apellido": "Erhardt Siewes",
+    "cedula": "3640830",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "68",
+    "nombre": "Jose Ramon",
+    "apellido": "Galeano Rolon",
+    "cedula": "3612761",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "75",
+    "nombre": "Hector",
+    "apellido": "Villalba Alvarez",
+    "cedula": "3639781",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "79",
+    "nombre": "Juan Bautista",
+    "apellido": "Arzamendia Gonzalez",
+    "cedula": "4885159",
+    "fechaIngreso": "2021-07-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "82",
+    "nombre": "Lorenzo Nicasio",
+    "apellido": "Candia Aguayo",
+    "cedula": "1117416",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "100",
+    "nombre": "Lucas Arnaldo",
+    "apellido": "Bogado Nuñez",
+    "cedula": "5699988",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "106",
+    "nombre": "Agustin",
+    "apellido": "Piñanez Flores",
+    "cedula": "5374784",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "131",
+    "nombre": "Marco Antonio",
+    "apellido": "Gimenez Insfran",
+    "cedula": "6276798",
+    "fechaIngreso": "2021-04-19",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "132",
+    "nombre": "Carlos Ramon",
+    "apellido": "Caballero Pineda",
+    "cedula": "1266011",
+    "fechaIngreso": "2017-09-25",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "134",
+    "nombre": "Tasiano",
+    "apellido": "Franco Lopez",
+    "cedula": "3355693",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "168",
+    "nombre": "Pedro Manuel",
+    "apellido": "Spelt Acosta",
+    "cedula": "7589915",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "187",
+    "nombre": "Eleno",
+    "apellido": "Gimenez Bogado",
+    "cedula": "3709118",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "192",
+    "nombre": "Hernan Miguel",
+    "apellido": "Barboza Arce",
+    "cedula": "7304114",
+    "fechaIngreso": "2025-03-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "194",
+    "nombre": "Nelson Ariel",
+    "apellido": "Burgos Acosta",
+    "cedula": "3591860",
+    "fechaIngreso": "2022-06-01",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "196",
+    "nombre": "Dani Ariel",
+    "apellido": "Barrios Leon",
+    "cedula": "7160536",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "204",
+    "nombre": "Sergio Enmanuel",
+    "apellido": "Candia Paredes",
+    "cedula": "5549852",
+    "fechaIngreso": "2021-04-20",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "206",
+    "nombre": "Benito",
+    "apellido": "Baez Alvarez",
+    "cedula": "3851399",
+    "fechaIngreso": "2025-12-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "213",
+    "nombre": "Nelson Patricio",
+    "apellido": "Bogado Leguizamon",
+    "cedula": "3817108",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "218",
+    "nombre": "Francisco Nicolas",
+    "apellido": "Aranda Candia",
+    "cedula": "4890035",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "219",
+    "nombre": "Oscar Semion",
+    "apellido": "Aquino Bogado",
+    "cedula": "3825761",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "236",
+    "nombre": "Daniel",
+    "apellido": "Romero Britoz",
+    "cedula": "3635359",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "248",
+    "nombre": "Silvio Santiago",
+    "apellido": "Mendez Mendez",
+    "cedula": "2412342",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "252",
+    "nombre": "Cristian Javier",
+    "apellido": "Alonso Torres",
+    "cedula": "2865272",
+    "fechaIngreso": "2022-01-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "262",
+    "nombre": "Andres",
+    "apellido": "Acosta Candia",
+    "cedula": "5241310",
+    "fechaIngreso": "2020-08-12",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "270",
+    "nombre": "Manuel",
+    "apellido": "Areco Rolon",
+    "cedula": "6634524",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "278",
+    "nombre": "Leonardo",
+    "apellido": "Candia Bogado",
+    "cedula": "3543450",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "281",
+    "nombre": "Francisco Javier",
+    "apellido": "Nuñez",
+    "cedula": "4045494",
+    "fechaIngreso": "2021-04-20",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "284",
+    "nombre": "Blas Antonio",
+    "apellido": "Quintana Sanabria",
+    "cedula": "4030086",
+    "fechaIngreso": "2024-12-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "286",
+    "nombre": "Pedro Nolasco",
+    "apellido": "Rotela",
+    "cedula": "2436957",
+    "fechaIngreso": "2019-04-29",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "298",
+    "nombre": "Gonzalo Javier",
+    "apellido": "Rotela Mendoza",
+    "cedula": "4103456",
+    "fechaIngreso": "2017-09-25",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "309",
+    "nombre": "Francisco Javier",
+    "apellido": "Bogado Leguizamon",
+    "cedula": "4195216",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "313",
+    "nombre": "Guido Ricardo",
+    "apellido": "Arzamendia Morel",
+    "cedula": "6543936",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "314",
+    "nombre": "Amelio",
+    "apellido": "Gonzalez Bogado",
+    "cedula": "3544904",
+    "fechaIngreso": "2019-04-29",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "335",
+    "nombre": "Juan Carlos",
+    "apellido": "Flecha Benitez",
+    "cedula": "2677672",
+    "fechaIngreso": "2022-07-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "337",
+    "nombre": "Inocencio Ariel",
+    "apellido": "Torales Bernal",
+    "cedula": "5734458",
+    "fechaIngreso": "2020-11-09",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "356",
+    "nombre": "Carlos Miguel",
+    "apellido": "Galeano Morel",
+    "cedula": "6697121",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "357",
+    "nombre": "Derlis Javier",
+    "apellido": "Fleitas",
+    "cedula": "6004897",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "358",
+    "nombre": "Luis Fernando",
+    "apellido": "Giménez Vega",
+    "cedula": "6585169",
+    "fechaIngreso": "2019-12-19",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "371",
+    "nombre": "Francisco Javier",
+    "apellido": "Ramirez Gonzalez",
+    "cedula": "6153298",
+    "fechaIngreso": "2025-02-14",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "375",
+    "nombre": "Junior David",
+    "apellido": "Rotela Mendoza",
+    "cedula": "5335002",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "390",
+    "nombre": "Luis Rober",
+    "apellido": "Leguizamon",
+    "cedula": "5012686",
+    "fechaIngreso": "2019-08-16",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "395",
+    "nombre": "Alvino",
+    "apellido": "Duarte Baez",
+    "cedula": "5052095",
+    "fechaIngreso": "2022-10-21",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "397",
+    "nombre": "Julian Lidio",
+    "apellido": "Di Natale Gonzalez",
+    "cedula": "1499119",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "400",
+    "nombre": "Jose Nicolas",
+    "apellido": "Sanabria Fernandez",
+    "cedula": "1664219",
+    "fechaIngreso": "2023-07-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "401",
+    "nombre": "Samuel",
+    "apellido": "Martinez Bernal",
+    "cedula": "4938463",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "402",
+    "nombre": "Victor Hugo",
+    "apellido": "Martinez Franco",
+    "cedula": "6813910",
+    "fechaIngreso": "2021-04-26",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "408",
+    "nombre": "Sebasthian Manuel",
+    "apellido": "Baez Arrua",
+    "cedula": "5985169",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "426",
+    "nombre": "Roberto",
+    "apellido": "Ovelar Martinez",
+    "cedula": "2278868",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "428",
+    "nombre": "Jose Camilo",
+    "apellido": "Cabrera Bento",
+    "cedula": "4978480",
+    "fechaIngreso": "2019-12-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "430",
+    "nombre": "Jorge Daniel",
+    "apellido": "Jara Bogado",
+    "cedula": "6649238",
+    "fechaIngreso": "2017-05-11",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "435",
+    "nombre": "Jose Luis",
+    "apellido": "Medina Gonzalez",
+    "cedula": "6719721",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "436",
+    "nombre": "Gabriel Roman",
+    "apellido": "Aquino Bogado",
+    "cedula": "4811294",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "469",
+    "nombre": "Sergio Denis",
+    "apellido": "Barua Centurion",
+    "cedula": "5212796",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "471",
+    "nombre": "Mauricio Valentín",
+    "apellido": "Cuevas Mendez",
+    "cedula": "5041342",
+    "fechaIngreso": "2021-08-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "477",
+    "nombre": "Gerardo Misael",
+    "apellido": "Gavilan Ayala",
+    "cedula": "6006246",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "479",
+    "nombre": "Mario",
+    "apellido": "Palacios Arce",
+    "cedula": "5425941",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "482",
+    "nombre": "Richar Pelagio",
+    "apellido": "Enriquez",
+    "cedula": "4370094",
+    "fechaIngreso": "2022-01-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "483",
+    "nombre": "Ysmael Fernando",
+    "apellido": "Patiño Leguizamon",
+    "cedula": "7032540",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "490",
+    "nombre": "Richard Denes",
+    "apellido": "Acosta Caro",
+    "cedula": "4993182",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "492",
+    "nombre": "Juan Hector",
+    "apellido": "Quintana Aquino",
+    "cedula": "1946559",
+    "fechaIngreso": "2018-01-08",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "497",
+    "nombre": "Remberto",
+    "apellido": "Areco Valdez",
+    "cedula": "4913878",
+    "fechaIngreso": "2021-05-26",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "499",
+    "nombre": "Jonatan David",
+    "apellido": "Aguayo Velazquez",
+    "cedula": "6870951",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "507",
+    "nombre": "Cirilo",
+    "apellido": "Gonzalez Galeano",
+    "cedula": "4059269",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "511",
+    "nombre": "Marcos Antonio",
+    "apellido": "Montania Palacios",
+    "cedula": "5489703",
+    "fechaIngreso": "2022-01-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "514",
+    "nombre": "Alberto Ramon",
+    "apellido": "Duarte Ramirez",
+    "cedula": "5290305",
+    "fechaIngreso": "2022-02-17",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "518",
+    "nombre": "Juan Sebastian",
+    "apellido": "Benitez Almada",
+    "cedula": "7358179",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "522",
+    "nombre": "Jose Saturnino",
+    "apellido": "Caceres Lopez",
+    "cedula": "7023944",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "530",
+    "nombre": "Cristian Gabriel",
+    "apellido": "Saravia Diaz",
+    "cedula": "1995792",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "535",
+    "nombre": "Marcos Javier",
+    "apellido": "Mendiola Vallejos",
+    "cedula": "6195579",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "541",
+    "nombre": "Arnaldo Jose",
+    "apellido": "Galeano",
+    "cedula": "4793485",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "561",
+    "nombre": "Ivan Marcelo",
+    "apellido": "Gimenez Surian",
+    "cedula": "6256858",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "579",
+    "nombre": "Carlos Manuel",
+    "apellido": "Peña Martinez",
+    "cedula": "8549525",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "587",
+    "nombre": "Rodrigo Daniel",
+    "apellido": "Ferreira Palacios",
+    "cedula": "6654864",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "591",
+    "nombre": "Victor Manuel",
+    "apellido": "Romero Garcia",
+    "cedula": "5853851",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Playa de Faena",
+    "grupo": "10"
+  },
+  {
+    "legajo": "1",
+    "nombre": "Pedro Celestino",
+    "apellido": "Mendez Paredes",
+    "cedula": "4544570",
+    "fechaIngreso": "2019-01-11",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "4",
+    "nombre": "Jorge Ramon",
+    "apellido": "Sanabria Saucedo",
+    "cedula": "3532503",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "9",
+    "nombre": "Nancy Estela",
+    "apellido": "Ovelar Romero",
+    "cedula": "4480007",
+    "fechaIngreso": "2019-10-11",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "11",
+    "nombre": "Carlos Manuel",
+    "apellido": "Aranda Cañete",
+    "cedula": "7379028",
+    "fechaIngreso": "2020-06-08",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "13",
+    "nombre": "Bernarda",
+    "apellido": "Barrios Mendez",
+    "cedula": "5307699",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "38",
+    "nombre": "Mirtha Elizabeth",
+    "apellido": "Torales Oporto",
+    "cedula": "5841662",
+    "fechaIngreso": "2025-03-03",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "47",
+    "nombre": "Fernando Ramon",
+    "apellido": "Mendez Vallejos",
+    "cedula": "5244529",
+    "fechaIngreso": "2020-07-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "76",
+    "nombre": "Juan Carlos",
+    "apellido": "Aranda Aranda",
+    "cedula": "3591815",
+    "fechaIngreso": "2019-02-01",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "92",
+    "nombre": "Liz Paola",
+    "apellido": "Gonzalez Acosta",
+    "cedula": "5740087",
+    "fechaIngreso": "2020-05-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "93",
+    "nombre": "Katheryne Dayhana",
+    "apellido": "Aranda Mendez",
+    "cedula": "7389912",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "103",
+    "nombre": "Rodolfo Marcelino",
+    "apellido": "Ovando Insfran",
+    "cedula": "1918843",
+    "fechaIngreso": "2017-01-12",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "109",
+    "nombre": "Luz Karina",
+    "apellido": "Candia de Gonzalez",
+    "cedula": "4647103",
+    "fechaIngreso": "2025-06-03",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "117",
+    "nombre": "Maria Adolfina",
+    "apellido": "Garcia de Romero",
+    "cedula": "1122099",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "126",
+    "nombre": "Oscar Daniel",
+    "apellido": "Galeano Villamayor",
+    "cedula": "5417472",
+    "fechaIngreso": "2022-10-21",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "127",
+    "nombre": "Silvia Mercedes",
+    "apellido": "Aveiro Bogado",
+    "cedula": "4249202",
+    "fechaIngreso": "2019-07-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "129",
+    "nombre": "Angelica",
+    "apellido": "Acosta",
+    "cedula": "3251774",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "140",
+    "nombre": "Lelys Rossana",
+    "apellido": "Vera",
+    "cedula": "5645794",
+    "fechaIngreso": "2018-11-28",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "142",
+    "nombre": "Lourdes",
+    "apellido": "Mieres Barrios",
+    "cedula": "5619187",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "152",
+    "nombre": "Evelio Ramon",
+    "apellido": "Torres Candia",
+    "cedula": "3821519",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "159",
+    "nombre": "Leticia",
+    "apellido": "Cubas Alvarez",
+    "cedula": "3647763",
+    "fechaIngreso": "2019-04-29",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "166",
+    "nombre": "Francisco Javier",
+    "apellido": "Perez",
+    "cedula": "7994087",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "177",
+    "nombre": "Edgar Ramon",
+    "apellido": "Ovelar Romero",
+    "cedula": "4615398",
+    "fechaIngreso": "2017-07-05",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "189",
+    "nombre": "Cristian Denis",
+    "apellido": "Aranda Roman",
+    "cedula": "7382591",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "205",
+    "nombre": "Richar Ariel",
+    "apellido": "Rolon Ramirez",
+    "cedula": "6565572",
+    "fechaIngreso": "2026-01-05",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "217",
+    "nombre": "Juana Evangelista",
+    "apellido": "Elion Espillaga",
+    "cedula": "4020487",
+    "fechaIngreso": "2022-06-01",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "223",
+    "nombre": "Amancio",
+    "apellido": "Duarte Alvarez",
+    "cedula": "2442999",
+    "fechaIngreso": "2022-06-01",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "231",
+    "nombre": "Freddy Andres",
+    "apellido": "Rotela Cañete",
+    "cedula": "3556995",
+    "fechaIngreso": "2022-07-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "239",
+    "nombre": "Gustavo Adolfo",
+    "apellido": "Franco Gonzalez",
+    "cedula": "6327287",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "241",
+    "nombre": "Limpia Concepcion",
+    "apellido": "Rotela Nuñez",
+    "cedula": "1118381",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "245",
+    "nombre": "Marlene Concepcion",
+    "apellido": "Aquino Bogado",
+    "cedula": "4811296",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "253",
+    "nombre": "Elder Fabian",
+    "apellido": "Gonzalez Villalba",
+    "cedula": "5443190",
+    "fechaIngreso": "2023-09-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "254",
+    "nombre": "Miguel Angel",
+    "apellido": "Martinez Amarilla",
+    "cedula": "4272597",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "257",
+    "nombre": "Juan Gabriel",
+    "apellido": "Candia Acosta",
+    "cedula": "6021499",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "264",
+    "nombre": "Pedro Luis",
+    "apellido": "Torres Leon",
+    "cedula": "7344139",
+    "fechaIngreso": "2021-10-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "266",
+    "nombre": "Leidy Liliana",
+    "apellido": "Aquino Candia",
+    "cedula": "5691443",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "268",
+    "nombre": "Cristian Ariel",
+    "apellido": "Benitez Benitez",
+    "cedula": "5497092",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "272",
+    "nombre": "Angel Ramon",
+    "apellido": "Aranda Escobar",
+    "cedula": "3808041",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "274",
+    "nombre": "Dylan Dario",
+    "apellido": "Alegre Benitez",
+    "cedula": "5419819",
+    "fechaIngreso": "2024-02-10",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "289",
+    "nombre": "Pedro Ivan",
+    "apellido": "Candia Jara",
+    "cedula": "5554792",
+    "fechaIngreso": "2017-01-19",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "293",
+    "nombre": "Lisandro Emmanuel",
+    "apellido": "Portillo Rios",
+    "cedula": "5497458",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "300",
+    "nombre": "Tadeo Andres",
+    "apellido": "Aranda Cañete",
+    "cedula": "7349375",
+    "fechaIngreso": "2017-11-17",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "304",
+    "nombre": "Eladio",
+    "apellido": "Torres",
+    "cedula": "5276951",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "310",
+    "nombre": "Rene",
+    "apellido": "Riquelme Benitez",
+    "cedula": "2533997",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "316",
+    "nombre": "Antonio",
+    "apellido": "Aranda Escobar",
+    "cedula": "4221760",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "318",
+    "nombre": "Jose",
+    "apellido": "Contreras",
+    "cedula": "3034898",
+    "fechaIngreso": "2021-07-15",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "320",
+    "nombre": "Silvia Beatriz",
+    "apellido": "Nuñez Molinas",
+    "cedula": "5217029",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "324",
+    "nombre": "Derlis Marcial",
+    "apellido": "Ayala Oviedo",
+    "cedula": "4188087",
+    "fechaIngreso": "2020-01-06",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "347",
+    "nombre": "Adolfo",
+    "apellido": "Centurion Rodriguez",
+    "cedula": "2042877",
+    "fechaIngreso": "2023-11-06",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "350",
+    "nombre": "Rivaldo Aparicio",
+    "apellido": "Ayala Romero",
+    "cedula": "7346956",
+    "fechaIngreso": "2025-02-14",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "362",
+    "nombre": "José Alexis",
+    "apellido": "Cáceres Mareco",
+    "cedula": "5434130",
+    "fechaIngreso": "2019-10-14",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "365",
+    "nombre": "Alberto",
+    "apellido": "Lopez Ramirez",
+    "cedula": "4608290",
+    "fechaIngreso": "2017-08-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "366",
+    "nombre": "Eliodoro Bladimir",
+    "apellido": "Maidana Zarate",
+    "cedula": "7727474",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "368",
+    "nombre": "Anibal",
+    "apellido": "Diaz Montiel",
+    "cedula": "5465217",
+    "fechaIngreso": "2021-10-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "374",
+    "nombre": "Jose Miguel",
+    "apellido": "Martinez Baez",
+    "cedula": "4844351",
+    "fechaIngreso": "2023-04-03",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "376",
+    "nombre": "Irma Beatriz",
+    "apellido": "Estigarribia Leon",
+    "cedula": "4514565",
+    "fechaIngreso": "2019-04-29",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "392",
+    "nombre": "Claudelina",
+    "apellido": "Leon de Cubilla",
+    "cedula": "4962416",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "403",
+    "nombre": "Victor Hugo",
+    "apellido": "Villalba",
+    "cedula": "2114647",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "406",
+    "nombre": "Alfidio",
+    "apellido": "Ovelar Martinez",
+    "cedula": "1799075",
+    "fechaIngreso": "2023-03-06",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "412",
+    "nombre": "Arnaldo Antonio",
+    "apellido": "Caceres",
+    "cedula": "4552450",
+    "fechaIngreso": "2019-07-16",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "413",
+    "nombre": "Lucio",
+    "apellido": "Romero Paredes",
+    "cedula": "2933723",
+    "fechaIngreso": "2024-02-26",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "423",
+    "nombre": "Jovino",
+    "apellido": "Silvero",
+    "cedula": "4769415",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "445",
+    "nombre": "Viviana",
+    "apellido": "Argaña de Baez",
+    "cedula": "3530389",
+    "fechaIngreso": "2021-07-05",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "447",
+    "nombre": "Olga",
+    "apellido": "Busto Brizueña",
+    "cedula": "6208083",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "460",
+    "nombre": "Ricardo",
+    "apellido": "Candia Sosa",
+    "cedula": "5784796",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "472",
+    "nombre": "Mario",
+    "apellido": "Oviedo Enciso",
+    "cedula": "2944623",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "473",
+    "nombre": "Carlos Fabrizzio",
+    "apellido": "Villasantti Bogado",
+    "cedula": "7085532",
+    "fechaIngreso": "2021-08-16",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "485",
+    "nombre": "Eugenio Ramon",
+    "apellido": "Leguizamon Aquino",
+    "cedula": "1539796",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "502",
+    "nombre": "Roque Claudelino",
+    "apellido": "Ramirez",
+    "cedula": "8071987",
+    "fechaIngreso": "2021-10-09",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "510",
+    "nombre": "Cesar Emanuel",
+    "apellido": "Galeano Benitez",
+    "cedula": "7150182",
+    "fechaIngreso": "2022-02-17",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "516",
+    "nombre": "Alexsander Alberto",
+    "apellido": "Aquino Rotela",
+    "cedula": "6023663",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "517",
+    "nombre": "Juan Heber",
+    "apellido": "Segovia Martinez",
+    "cedula": "5771218",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "532",
+    "nombre": "Luis Alfredo",
+    "apellido": "Ojeda Almada",
+    "cedula": "5161650",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "533",
+    "nombre": "Marcos Gabriel",
+    "apellido": "Ruiz Molina",
+    "cedula": "4399177",
+    "fechaIngreso": "2024-02-26",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "536",
+    "nombre": "Alberto Damian",
+    "apellido": "Argaña Arevalo",
+    "cedula": "3985010",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "562",
+    "nombre": "Sergio Daniel",
+    "apellido": "Sanabria Haudenchild",
+    "cedula": "6098460",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "564",
+    "nombre": "Dionisio",
+    "apellido": "Baez",
+    "cedula": "4679071",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "577",
+    "nombre": "Cristhian David",
+    "apellido": "Aguilar Bento",
+    "cedula": "4831725",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "584",
+    "nombre": "Nery Daniel",
+    "apellido": "Benitez Almada",
+    "cedula": "5207999",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Menudencia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "2",
+    "nombre": "Richard",
+    "apellido": "Gonzalez",
+    "cedula": "5989525",
+    "fechaIngreso": "2019-02-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "3",
+    "nombre": "Miguel Angel",
+    "apellido": "Ayala Villalba",
+    "cedula": "2225774",
+    "fechaIngreso": "2019-07-01",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "8",
+    "nombre": "Leonora",
+    "apellido": "Vallejos",
+    "cedula": "3736145",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "12",
+    "nombre": "Jhonatan Damian",
+    "apellido": "Talavera Escobar",
+    "cedula": "6905551",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "20",
+    "nombre": "Milciades",
+    "apellido": "Riquelme Rojas",
+    "cedula": "5611532",
+    "fechaIngreso": "2020-11-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "22",
+    "nombre": "Lourdes Marilina",
+    "apellido": "Gonzalez",
+    "cedula": "4056734",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "24",
+    "nombre": "Mariela",
+    "apellido": "Oporto Martinez",
+    "cedula": "6926249",
+    "fechaIngreso": "2020-11-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "28",
+    "nombre": "Alfredo",
+    "apellido": "Bogado Franco",
+    "cedula": "4942160",
+    "fechaIngreso": "2017-07-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "30",
+    "nombre": "Margarita",
+    "apellido": "Taboada Davalo",
+    "cedula": "3946336",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "31",
+    "nombre": "Nadia Jazmin",
+    "apellido": "Gonzalez Toledo",
+    "cedula": "6993264",
+    "fechaIngreso": "2019-05-22",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "32",
+    "nombre": "Juan José",
+    "apellido": "Méndez Aveiro",
+    "cedula": "6561978",
+    "fechaIngreso": "2020-01-16",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "34",
+    "nombre": "Mariela Ester",
+    "apellido": "Bogado Leguizamon",
+    "cedula": "4806985",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "35",
+    "nombre": "Josefina",
+    "apellido": "Soria de las Cueva",
+    "cedula": "7325983",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "36",
+    "nombre": "Juan Carlos",
+    "apellido": "Gonzalez Britez",
+    "cedula": "6524116",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "43",
+    "nombre": "Maria Antonela",
+    "apellido": "Ortiz Ramos",
+    "cedula": "4929316",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "45",
+    "nombre": "Gustavo Sebastian",
+    "apellido": "Rojas Rojas",
+    "cedula": "6936293",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "51",
+    "nombre": "Vicente Javier",
+    "apellido": "Jimenez Galeano",
+    "cedula": "1542112",
+    "fechaIngreso": "2019-02-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "54",
+    "nombre": "Liz Carolina",
+    "apellido": "Lopez de Caro",
+    "cedula": "4011745",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "58",
+    "nombre": "Milagros Lujan",
+    "apellido": "Zalazar Mendez",
+    "cedula": "7324067",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "59",
+    "nombre": "Alan Daniel",
+    "apellido": "Segovia Rodriguez",
+    "cedula": "6060354",
+    "fechaIngreso": "2017-01-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "67",
+    "nombre": "Angel Alfonso",
+    "apellido": "Ruiz Diaz Arce",
+    "cedula": "3536663",
+    "fechaIngreso": "2018-03-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "69",
+    "nombre": "Angel David",
+    "apellido": "Acosta Saucedo",
+    "cedula": "6156661",
+    "fechaIngreso": "2017-10-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "70",
+    "nombre": "Alicia Paola",
+    "apellido": "Vera Patiño",
+    "cedula": "4464585",
+    "fechaIngreso": "2021-04-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "71",
+    "nombre": "Mario Daniel",
+    "apellido": "Bernal",
+    "cedula": "5133899",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "74",
+    "nombre": "Edith Natalia",
+    "apellido": "Santacruz Ruiz Diaz",
+    "cedula": "4819872",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "78",
+    "nombre": "Adilson Daniel",
+    "apellido": "Leguizamon Cantero",
+    "cedula": "5498379",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "84",
+    "nombre": "Lucas Adrian",
+    "apellido": "Leguizamon Resquin",
+    "cedula": "5214018",
+    "fechaIngreso": "2020-05-08",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "86",
+    "nombre": "Balbino Ramon",
+    "apellido": "Lopez Ortega",
+    "cedula": "2516136",
+    "fechaIngreso": "2020-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "88",
+    "nombre": "Oliva Concepcion",
+    "apellido": "Leguizamon Cañete",
+    "cedula": "4688019",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "89",
+    "nombre": "Nestor Daniel",
+    "apellido": "Cuevas Candia",
+    "cedula": "4006836",
+    "fechaIngreso": "2026-01-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "101",
+    "nombre": "Cesar Luis",
+    "apellido": "Riveros Mendez",
+    "cedula": "5878956",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "102",
+    "nombre": "Miguel Angel Ramon",
+    "apellido": "Gonzalez Caceres",
+    "cedula": "2214028",
+    "fechaIngreso": "2023-04-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "104",
+    "nombre": "Luz Carolina",
+    "apellido": "Escobar Rotela",
+    "cedula": "5771187",
+    "fechaIngreso": "2020-09-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "105",
+    "nombre": "Victor Daniel",
+    "apellido": "Armoa Gimenez",
+    "cedula": "5403755",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "107",
+    "nombre": "Fatima Ramona",
+    "apellido": "Caceres Villalba",
+    "cedula": "5163753",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "108",
+    "nombre": "Liliana",
+    "apellido": "Fariña Martinez",
+    "cedula": "7018048",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "112",
+    "nombre": "Jaime Ruben",
+    "apellido": "Ortiz Colman",
+    "cedula": "6590414",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "114",
+    "nombre": "Cesar Enrique",
+    "apellido": "Balbuena",
+    "cedula": "4552233",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "116",
+    "nombre": "Hugo Arnaldo",
+    "apellido": "Chaparro",
+    "cedula": "4705802",
+    "fechaIngreso": "2019-07-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "118",
+    "nombre": "Agustin Ramon",
+    "apellido": "Candia Bogado",
+    "cedula": "4676991",
+    "fechaIngreso": "2018-11-16",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "119",
+    "nombre": "Lidio",
+    "apellido": "Bogado Aguayo",
+    "cedula": "4213828",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "120",
+    "nombre": "Zunilda",
+    "apellido": "Sanabria de Vazquez",
+    "cedula": "2364100",
+    "fechaIngreso": "2019-02-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "121",
+    "nombre": "Justo",
+    "apellido": "Zeballos Franco",
+    "cedula": "4342127",
+    "fechaIngreso": "2018-08-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "123",
+    "nombre": "Antonio Fabian",
+    "apellido": "Ferreira",
+    "cedula": "7033867",
+    "fechaIngreso": "2023-09-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "125",
+    "nombre": "Tomas Fernando",
+    "apellido": "Sanabria Gray",
+    "cedula": "5851263",
+    "fechaIngreso": "2024-07-08",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "141",
+    "nombre": "Maria Eugenia",
+    "apellido": "Palacios Torres",
+    "cedula": "3888809",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "143",
+    "nombre": "Jose Luis",
+    "apellido": "Franco Palacio",
+    "cedula": "5667219",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "145",
+    "nombre": "Milciades Daniel",
+    "apellido": "Torres Caballero",
+    "cedula": "3913785",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "149",
+    "nombre": "Paolo Daniel",
+    "apellido": "Arzamendia Morel",
+    "cedula": "6543939",
+    "fechaIngreso": "2018-11-28",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "153",
+    "nombre": "Humberto Ramon",
+    "apellido": "Insfran Ovelar",
+    "cedula": "4100895",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "154",
+    "nombre": "Mario",
+    "apellido": "Gonzalez Saucedo",
+    "cedula": "2467621",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "156",
+    "nombre": "Lourdes",
+    "apellido": "Mongelos Gonzalez",
+    "cedula": "1882209",
+    "fechaIngreso": "2026-01-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "158",
+    "nombre": "Natasha Nicole",
+    "apellido": "Franco Ferreira",
+    "cedula": "5233865",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "160",
+    "nombre": "Hugo Cesar",
+    "apellido": "Leguizamon Olmedo",
+    "cedula": "2299835",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "162",
+    "nombre": "Juan Ariel",
+    "apellido": "Alvarez Gonzalez",
+    "cedula": "6282676",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "163",
+    "nombre": "Carlos David",
+    "apellido": "Fretes Riveros",
+    "cedula": "4850613",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "164",
+    "nombre": "Favio Junior",
+    "apellido": "Cuevas Coronel",
+    "cedula": "7087620",
+    "fechaIngreso": "2017-11-27",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "165",
+    "nombre": "Laura Josefina",
+    "apellido": "Esquivel Quintana",
+    "cedula": "5031522",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "169",
+    "nombre": "Julio Cesar",
+    "apellido": "Mandari Vera",
+    "cedula": "5282635",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "170",
+    "nombre": "Silvio",
+    "apellido": "Contreras",
+    "cedula": "3619203",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "173",
+    "nombre": "Agustina",
+    "apellido": "Cuevas de Aguilar",
+    "cedula": "1833427",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "174",
+    "nombre": "Vicente",
+    "apellido": "Torales Gonzalez",
+    "cedula": "4648218",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "175",
+    "nombre": "Juan Ignacio",
+    "apellido": "Benitez Baez",
+    "cedula": "4051004",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "176",
+    "nombre": "Mirian Adela",
+    "apellido": "Acosta",
+    "cedula": "3943064",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "178",
+    "nombre": "Jhoan Sebastian",
+    "apellido": "Caro Lopez",
+    "cedula": "5853790",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "180",
+    "nombre": "Javier Pastor",
+    "apellido": "Ruiz Salinas",
+    "cedula": "6720679",
+    "fechaIngreso": "2020-01-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "182",
+    "nombre": "Esmilse Mariela",
+    "apellido": "Aveiro",
+    "cedula": "4679559",
+    "fechaIngreso": "2026-01-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "184",
+    "nombre": "Jose David",
+    "apellido": "Alvarenga Nuñez",
+    "cedula": "7356595",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "185",
+    "nombre": "Blanca Alicia",
+    "apellido": "Mendez",
+    "cedula": "3931869",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "190",
+    "nombre": "Cristhian Ariel",
+    "apellido": "Davalos Rolon",
+    "cedula": "6029712",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "191",
+    "nombre": "Carlos Antonio",
+    "apellido": "Correa Jara",
+    "cedula": "5705888",
+    "fechaIngreso": "2025-10-14",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "193",
+    "nombre": "Estela",
+    "apellido": "Benitez Vda de Gimenez",
+    "cedula": "1166759",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "202",
+    "nombre": "Alejandro",
+    "apellido": "Colman Acevedo",
+    "cedula": "5800656",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "207",
+    "nombre": "Armando Damian",
+    "apellido": "Silguero Mendez",
+    "cedula": "6562113",
+    "fechaIngreso": "2018-06-22",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "209",
+    "nombre": "Virino",
+    "apellido": "Esquivel Diaz",
+    "cedula": "1902144",
+    "fechaIngreso": "2017-03-27",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "212",
+    "nombre": "Juan Fernando",
+    "apellido": "Nuñez Ocampos",
+    "cedula": "7601196",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "214",
+    "nombre": "Gimena Estefania",
+    "apellido": "Candia Insfran",
+    "cedula": "5690267",
+    "fechaIngreso": "2022-07-25",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "220",
+    "nombre": "Arnaldo Tobias",
+    "apellido": "Chamorro Veron",
+    "cedula": "7120501",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "222",
+    "nombre": "Emilio",
+    "apellido": "Cubilla Mareco",
+    "cedula": "3991963",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "225",
+    "nombre": "Diego Francisco",
+    "apellido": "Gonzalez Escobar",
+    "cedula": "7588474",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "228",
+    "nombre": "Ygnacio Dario",
+    "apellido": "Mandari Vera",
+    "cedula": "7435126",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "235",
+    "nombre": "Edgar Ramon",
+    "apellido": "Rotela",
+    "cedula": "3216169",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "237",
+    "nombre": "Enrique Fabian",
+    "apellido": "Guarie Gavilan",
+    "cedula": "5815066",
+    "fechaIngreso": "2025-10-29",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "238",
+    "nombre": "Oscar Esteban",
+    "apellido": "Sosa Molinas",
+    "cedula": "4399195",
+    "fechaIngreso": "2021-04-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "240",
+    "nombre": "Hugo Ismael",
+    "apellido": "Riquelme Britez",
+    "cedula": "7150947",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "243",
+    "nombre": "Menelio",
+    "apellido": "Torales",
+    "cedula": "1830371",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "244",
+    "nombre": "Clara Maria",
+    "apellido": "Nuñez Acosta",
+    "cedula": "4657446",
+    "fechaIngreso": "2023-10-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "246",
+    "nombre": "Elvis Adrian",
+    "apellido": "Mendoza Echeverria",
+    "cedula": "5021997",
+    "fechaIngreso": "2019-08-16",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "249",
+    "nombre": "Bryan Elias",
+    "apellido": "Rodriguez Nuñez",
+    "cedula": "5702073",
+    "fechaIngreso": "2018-03-08",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "251",
+    "nombre": "Cristhian Javier",
+    "apellido": "Morel",
+    "cedula": "5793808",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "256",
+    "nombre": "Christian Gabriel",
+    "apellido": "Ruiz Benitez",
+    "cedula": "4597304",
+    "fechaIngreso": "2017-08-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "259",
+    "nombre": "Mirtha Beatriz",
+    "apellido": "Riveros Cantero",
+    "cedula": "3807615",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "261",
+    "nombre": "Braulio Ramon",
+    "apellido": "Andino Ortiz",
+    "cedula": "2303605",
+    "fechaIngreso": "2023-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "267",
+    "nombre": "Sonia Marlene",
+    "apellido": "Rodriguez Benitez",
+    "cedula": "3404550",
+    "fechaIngreso": "2022-06-01",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "271",
+    "nombre": "Aldo Toribio",
+    "apellido": "Ocampos Aguilar",
+    "cedula": "4862092",
+    "fechaIngreso": "2019-10-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "273",
+    "nombre": "Mauricio David",
+    "apellido": "Lopez Palacios",
+    "cedula": "7464114",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "276",
+    "nombre": "Hugo Santiago",
+    "apellido": "Rivas Gomez",
+    "cedula": "5276677",
+    "fechaIngreso": "2022-02-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "279",
+    "nombre": "Maria Liliana",
+    "apellido": "Escobar de Espinola",
+    "cedula": "4396871",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "280",
+    "nombre": "Aldo David",
+    "apellido": "Cuevas Villalba",
+    "cedula": "7475050",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "285",
+    "nombre": "Mario Cesar",
+    "apellido": "Mario Avila",
+    "cedula": "4876956",
+    "fechaIngreso": "2021-07-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "287",
+    "nombre": "Cristhian David",
+    "apellido": "Centurion Mencia",
+    "cedula": "6353943",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "288",
+    "nombre": "Nancy Estela",
+    "apellido": "Busto Brizueña",
+    "cedula": "6339267",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "292",
+    "nombre": "Sandra Elizabeth",
+    "apellido": "Candia",
+    "cedula": "2492942",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "295",
+    "nombre": "Jorge Ariel",
+    "apellido": "Dengues Gimenez",
+    "cedula": "5660402",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "296",
+    "nombre": "Jose Domingo",
+    "apellido": "Fernandez Diana",
+    "cedula": "4594221",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "303",
+    "nombre": "Carlos",
+    "apellido": "Sanabria Fleitas",
+    "cedula": "6006805",
+    "fechaIngreso": "2018-04-25",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "305",
+    "nombre": "Vidal Alexis",
+    "apellido": "Esquivel Gimenez",
+    "cedula": "8600237",
+    "fechaIngreso": "2020-08-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "308",
+    "nombre": "Pablo Daniel",
+    "apellido": "Ferreira Villalba",
+    "cedula": "3209781",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "312",
+    "nombre": "Denis Dario",
+    "apellido": "Romero Servian",
+    "cedula": "6176874",
+    "fechaIngreso": "2018-05-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "319",
+    "nombre": "Carmen",
+    "apellido": "Cardozo Cerdan",
+    "cedula": "4928805",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "321",
+    "nombre": "Daniel Eduardo",
+    "apellido": "Ortega Cañete",
+    "cedula": "4342253",
+    "fechaIngreso": "2021-05-26",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "326",
+    "nombre": "Isabel",
+    "apellido": "Pereira Gauto",
+    "cedula": "3692467",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "329",
+    "nombre": "Fabio Luis",
+    "apellido": "Cabrera Troche",
+    "cedula": "7737836",
+    "fechaIngreso": "2023-11-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "330",
+    "nombre": "Virgilio Enrique",
+    "apellido": "Nuñez Ovelar",
+    "cedula": "7131530",
+    "fechaIngreso": "2017-09-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "332",
+    "nombre": "Vilma",
+    "apellido": "Velazquez Gimenez",
+    "cedula": "3378806",
+    "fechaIngreso": "2022-06-01",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "333",
+    "nombre": "Liz Mabel",
+    "apellido": "Alegre Ruiz",
+    "cedula": "5923220",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "334",
+    "nombre": "Juan Angel",
+    "apellido": "Aranda Cañete",
+    "cedula": "6046311",
+    "fechaIngreso": "2019-07-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "338",
+    "nombre": "Roberto",
+    "apellido": "Torres Almiron",
+    "cedula": "6677874",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "340",
+    "nombre": "Jose Asuncion",
+    "apellido": "Mendez Rotela",
+    "cedula": "2147878",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "342",
+    "nombre": "Wilson",
+    "apellido": "Diaz Vazquez",
+    "cedula": "7241953",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "345",
+    "nombre": "Hilda Lourdes",
+    "apellido": "Brizuela Vazquez",
+    "cedula": "5812465",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "346",
+    "nombre": "Mario Ramon",
+    "apellido": "Garcia Noguera",
+    "cedula": "6124061",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "353",
+    "nombre": "Gisselle",
+    "apellido": "Coronel Rodas",
+    "cedula": "4976496",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "361",
+    "nombre": "Gilberto",
+    "apellido": "Acosta Amarilla",
+    "cedula": "8122141",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "363",
+    "nombre": "Rodolfo Matias",
+    "apellido": "Oviedo Cabrera",
+    "cedula": "5256980",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "364",
+    "nombre": "Alberto",
+    "apellido": "Paredes",
+    "cedula": "2210804",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "367",
+    "nombre": "Petronio",
+    "apellido": "Vera",
+    "cedula": "2285099",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "369",
+    "nombre": "Mauricio Alejandro",
+    "apellido": "Sanabria Villalba",
+    "cedula": "7721555",
+    "fechaIngreso": "2022-01-25",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "370",
+    "nombre": "Arnaldo Ariel",
+    "apellido": "Lopez Martínez",
+    "cedula": "5188872",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "372",
+    "nombre": "Rodrigo Damian",
+    "apellido": "Lopez Bogarin",
+    "cedula": "6811895",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "377",
+    "nombre": "Martin",
+    "apellido": "Echeverria Dominguez",
+    "cedula": "4508804",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "379",
+    "nombre": "Marcos Abel",
+    "apellido": "Gimenez Aquino",
+    "cedula": "5270308",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "384",
+    "nombre": "Fidelina",
+    "apellido": "Navarro Nuñez",
+    "cedula": "5360126",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "386",
+    "nombre": "Fernando Javier",
+    "apellido": "Valiente Duarte",
+    "cedula": "5687015",
+    "fechaIngreso": "2021-08-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "387",
+    "nombre": "Luis Angel",
+    "apellido": "Torres Peralta",
+    "cedula": "5767067",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "388",
+    "nombre": "Ovidio Ramon",
+    "apellido": "Torales Bernal",
+    "cedula": "5577572",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "391",
+    "nombre": "Antonio Cesar",
+    "apellido": "Rotela Lopez",
+    "cedula": "2107062",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "404",
+    "nombre": "Antonio Ignacio",
+    "apellido": "Caceres Cañete",
+    "cedula": "5979932",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "407",
+    "nombre": "Derlis",
+    "apellido": "Caceres",
+    "cedula": "5287443",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "410",
+    "nombre": "Maria Lourdes",
+    "apellido": "David",
+    "cedula": "4379841",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "411",
+    "nombre": "Ruth Elizabeth",
+    "apellido": "Gavilan Leiva",
+    "cedula": "7141112",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "415",
+    "nombre": "Rodrigo Ismael",
+    "apellido": "Rodriguez Bogado",
+    "cedula": "5671501",
+    "fechaIngreso": "2022-07-25",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "417",
+    "nombre": "Jessica Soledad",
+    "apellido": "Ojeda Bogado",
+    "cedula": "5751102",
+    "fechaIngreso": "2023-11-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "418",
+    "nombre": "Vanessa Esthela",
+    "apellido": "Ojeda Martinez",
+    "cedula": "7325558",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "421",
+    "nombre": "Arturo Moises",
+    "apellido": "Acosta Saucedo",
+    "cedula": "7326593",
+    "fechaIngreso": "2022-10-21",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "422",
+    "nombre": "Maria de Fatima",
+    "apellido": "Ortiz Romero",
+    "cedula": "5754822",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "424",
+    "nombre": "Jhon Richard",
+    "apellido": "Bordon Cañete",
+    "cedula": "3229571",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "427",
+    "nombre": "Venancia",
+    "apellido": "Meza Vda de Ortiz",
+    "cedula": "4753447",
+    "fechaIngreso": "2025-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "431",
+    "nombre": "Victor",
+    "apellido": "Gamarra",
+    "cedula": "3225986",
+    "fechaIngreso": "2023-05-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "432",
+    "nombre": "Denis Ramon",
+    "apellido": "Talavera Peña",
+    "cedula": "4357710",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "434",
+    "nombre": "Christian David",
+    "apellido": "Escobar Ayala",
+    "cedula": "7907961",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "437",
+    "nombre": "Noelia Guadalupe",
+    "apellido": "Valdez Gimenez",
+    "cedula": "5548606",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "439",
+    "nombre": "Cristian",
+    "apellido": "Cuevas Martinez",
+    "cedula": "4225519",
+    "fechaIngreso": "2018-05-07",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "440",
+    "nombre": "Ruben Dario",
+    "apellido": "Duarte Larrosa",
+    "cedula": "4844532",
+    "fechaIngreso": "2024-10-01",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "441",
+    "nombre": "Miguel Angel",
+    "apellido": "Mandari Vera",
+    "cedula": "5280305",
+    "fechaIngreso": "2023-06-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "442",
+    "nombre": "Catalina",
+    "apellido": "Jara de Lopez",
+    "cedula": "2069375",
+    "fechaIngreso": "2021-10-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "443",
+    "nombre": "Jose Felipe",
+    "apellido": "Sartorio Santacruz",
+    "cedula": "5102003",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "444",
+    "nombre": "Julio Cesar",
+    "apellido": "Ovelar Martinez",
+    "cedula": "5789996",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "452",
+    "nombre": "Patricia Soledad",
+    "apellido": "Ferreira Cuevas",
+    "cedula": "4383599",
+    "fechaIngreso": "2026-04-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "453",
+    "nombre": "Adelina",
+    "apellido": "Rolon Ramirez",
+    "cedula": "6582000",
+    "fechaIngreso": "2023-09-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "456",
+    "nombre": "Romina Gissel",
+    "apellido": "Argaña Gimenez",
+    "cedula": "4854567",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "457",
+    "nombre": "Leonardo",
+    "apellido": "Amarilla Barrios",
+    "cedula": "1378302",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "458",
+    "nombre": "Diego Armando",
+    "apellido": "Barua Centurion",
+    "cedula": "4032487",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "461",
+    "nombre": "Cristobal David",
+    "apellido": "Candia Molinas",
+    "cedula": "5711456",
+    "fechaIngreso": "2023-07-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "462",
+    "nombre": "Nayeli Anahi",
+    "apellido": "Romero Cabrera",
+    "cedula": "6228499",
+    "fechaIngreso": "2025-02-14",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "463",
+    "nombre": "Ana Elizabeth",
+    "apellido": "Salinas Rios",
+    "cedula": "2127650",
+    "fechaIngreso": "2026-04-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "464",
+    "nombre": "Maria Raquel",
+    "apellido": "Cardozo",
+    "cedula": "5115353",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "466",
+    "nombre": "Jose Miguel",
+    "apellido": "Pereira",
+    "cedula": "4479298",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "467",
+    "nombre": "Derlis Javier",
+    "apellido": "Gonzalez Baez",
+    "cedula": "6011006",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "468",
+    "nombre": "Junior",
+    "apellido": "Arce Rotela",
+    "cedula": "4993293",
+    "fechaIngreso": "2017-03-13",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "469",
+    "nombre": "Angela Eugenia",
+    "apellido": "Barua Centurion",
+    "cedula": "5212796",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "470",
+    "nombre": "Osvaldo",
+    "apellido": "Benitez Galeano",
+    "cedula": "6654864",
+    "fechaIngreso": "2025-10-09",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "471",
+    "nombre": "Marcos Daniel",
+    "apellido": "Cuevas Mendez",
+    "cedula": "5041342",
+    "fechaIngreso": "2021-08-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "511",
+    "nombre": "Marcos Luis",
+    "apellido": "Montania Palacios",
+    "cedula": "5489703",
+    "fechaIngreso": "2022-01-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "12",
+    "nombre": "Perla Beatriz",
+    "apellido": "Talavera Escobar",
+    "cedula": "6905551",
+    "fechaIngreso": "2026-05-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "23",
+    "nombre": "Arnaldo",
+    "apellido": "Chamorro Veron",
+    "cedula": "7120501",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "37",
+    "nombre": "Andrea Maria",
+    "apellido": "Mereles Falcon",
+    "cedula": "5505904",
+    "fechaIngreso": "2022-04-27",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "139",
+    "nombre": "Sergio Daniel",
+    "apellido": "Leguizamon Leguizamon",
+    "cedula": "7483070",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "312",
+    "nombre": "Denis Francisco",
+    "apellido": "Romero Servian",
+    "cedula": "6176874",
+    "fechaIngreso": "2018-05-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "351",
+    "nombre": "Jose Concepcion",
+    "apellido": "Gonzalez Machain",
+    "cedula": "1048149",
+    "fechaIngreso": "2020-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "370",
+    "nombre": "Wilson Ramon",
+    "apellido": "Lopez Martínez",
+    "cedula": "5188872",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "414",
+    "nombre": "Edgar Gerardo",
+    "apellido": "Palacios Torres",
+    "cedula": "5417138",
+    "fechaIngreso": "2018-04-27",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "441",
+    "nombre": "Miguel Angel",
+    "apellido": "Mandari Vera",
+    "cedula": "5280305",
+    "fechaIngreso": "2023-06-05",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "530",
+    "nombre": "Sebastian De Jesus",
+    "apellido": "Saravia Diaz",
+    "cedula": "1995792",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "38",
+    "nombre": "Violeta Yamilt",
+    "apellido": "Torales Oporto",
+    "cedula": "5841662",
+    "fechaIngreso": "2025-03-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "93",
+    "nombre": "Katheryne Dayhana",
+    "apellido": "Aranda Mendez",
+    "cedula": "7389912",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "109",
+    "nombre": "Luz Karina",
+    "apellido": "Candia de Gonzalez",
+    "cedula": "4647103",
+    "fechaIngreso": "2025-06-03",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "190",
+    "nombre": "Liz Paola",
+    "apellido": "Davalos Rolon",
+    "cedula": "6029712",
+    "fechaIngreso": "2026-02-12",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "208",
+    "nombre": "Wilson Ramon",
+    "apellido": "Melgarejo Armoa",
+    "cedula": "5772724",
+    "fechaIngreso": "2023-11-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "312",
+    "nombre": "Denis Leonardo",
+    "apellido": "Romero Servian",
+    "cedula": "6176874",
+    "fechaIngreso": "2018-05-11",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "333",
+    "nombre": "Liz Mabel",
+    "apellido": "Alegre Ruiz",
+    "cedula": "5923220",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "353",
+    "nombre": "Gisselle",
+    "apellido": "Coronel Rodas",
+    "cedula": "4976496",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "377",
+    "nombre": "Martin",
+    "apellido": "Echeverria Dominguez",
+    "cedula": "4508804",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "404",
+    "nombre": "Braihan David",
+    "apellido": "Caceres Cañete",
+    "cedula": "5979932",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "415",
+    "nombre": "Diego Dario",
+    "apellido": "Rodriguez Bogado",
+    "cedula": "5671501",
+    "fechaIngreso": "2022-07-25",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "417",
+    "nombre": "Jessica Soledad",
+    "apellido": "Ojeda Bogado",
+    "cedula": "5751102",
+    "fechaIngreso": "2023-11-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "418",
+    "nombre": "Vanessa Esthela",
+    "apellido": "Ojeda Martinez",
+    "cedula": "7325558",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "434",
+    "nombre": "Christian David",
+    "apellido": "Escobar Ayala",
+    "cedula": "7907961",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "452",
+    "nombre": "Loyde Raquel",
+    "apellido": "Ferreira Cuevas",
+    "cedula": "4383599",
+    "fechaIngreso": "2026-04-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "410",
+    "nombre": "Maria De Los Angeles",
+    "apellido": "David",
+    "cedula": "4379841",
+    "fechaIngreso": "2026-01-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "411",
+    "nombre": "Ruth Elizabeth",
+    "apellido": "Gavilan Leiva",
+    "cedula": "7141112",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "437",
+    "nombre": "Noelia Guadalupe",
+    "apellido": "Valdez Gimenez",
+    "cedula": "5548606",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "456",
+    "nombre": "Romina Gissel",
+    "apellido": "Argaña Gimenez",
+    "cedula": "4854567",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "582",
+    "nombre": "Nolasco Manuel",
+    "apellido": "Fernandez Bogado",
+    "cedula": "6848806",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "252",
+    "nombre": "Cristian Javier",
+    "apellido": "Alonso Torres",
+    "cedula": "2865272",
+    "fechaIngreso": "2022-01-18",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "308",
+    "nombre": "Pablo David",
+    "apellido": "Ferreira Villalba",
+    "cedula": "3209781",
+    "fechaIngreso": "2025-10-06",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "384",
+    "nombre": "Alicia",
+    "apellido": "Navarro Nuñez",
+    "cedula": "5360126",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "339",
+    "nombre": "Ever Amelio",
+    "apellido": "Pesoa Acevedo",
+    "cedula": "5825893",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "381",
+    "nombre": "Hector",
+    "apellido": "Chena Alegre",
+    "cedula": "5720321",
+    "fechaIngreso": "2017-04-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "54",
+    "nombre": "Jose Luis",
+    "apellido": "Lopez de Caro",
+    "cedula": "4011745",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "145",
+    "nombre": "Richar Matias",
+    "apellido": "Torres Caballero",
+    "cedula": "3913785",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "176",
+    "nombre": "Karina Elizabeth",
+    "apellido": "Acosta",
+    "cedula": "3943064",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "483",
+    "nombre": "Stiven Ysmael",
+    "apellido": "Patiño Leguizamon",
+    "cedula": "7032540",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Despostada",
+    "grupo": "10"
+  },
+  {
+    "legajo": "143",
+    "nombre": "Jose Luis",
+    "apellido": "Franco Palacio",
+    "cedula": "5667219",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "175",
+    "nombre": "Juan Ignacio",
+    "apellido": "Benitez Baez",
+    "cedula": "4051004",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "182",
+    "nombre": "Esmilse Mariela",
+    "apellido": "Aveiro",
+    "cedula": "4679559",
+    "fechaIngreso": "2026-01-05",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "185",
+    "nombre": "Blanca Alicia",
+    "apellido": "Mendez",
+    "cedula": "3931869",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "238",
+    "nombre": "Oscar Narciso",
+    "apellido": "Sosa Molinas",
+    "cedula": "4399195",
+    "fechaIngreso": "2021-04-20",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "273",
+    "nombre": "Orlando Nicolas",
+    "apellido": "Lopez Palacios",
+    "cedula": "7464114",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "276",
+    "nombre": "Hugo Santiago",
+    "apellido": "Rivas Gomez",
+    "cedula": "5276677",
+    "fechaIngreso": "2022-02-17",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "279",
+    "nombre": "Maria Liliana",
+    "apellido": "Escobar de Espinola",
+    "cedula": "4396871",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "280",
+    "nombre": "Marcelo David",
+    "apellido": "Cuevas Villalba",
+    "cedula": "7475050",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "350",
+    "nombre": "Junior Roberto",
+    "apellido": "Ayala Romero",
+    "cedula": "7346956",
+    "fechaIngreso": "2025-02-14",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "318",
+    "nombre": "Jose Del Rosario",
+    "apellido": "Contreras",
+    "cedula": "3034898",
+    "fechaIngreso": "2021-07-15",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "370",
+    "nombre": "Arnaldo Ariel",
+    "apellido": "Lopez Martínez",
+    "cedula": "5188872",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "379",
+    "nombre": "Marcos Abel",
+    "apellido": "Gimenez Aquino",
+    "cedula": "5270308",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "384",
+    "nombre": "Fidelina",
+    "apellido": "Navarro Nuñez",
+    "cedula": "5360126",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "578",
+    "nombre": "Gustavo Ruben",
+    "apellido": "Vera Benitez",
+    "cedula": "4643458",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "395",
+    "nombre": "Albino Mario",
+    "apellido": "Duarte Baez",
+    "cedula": "5052095",
+    "fechaIngreso": "2022-10-21",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "583",
+    "nombre": "Nestor Damian",
+    "apellido": "Ozuna Armoa",
+    "cedula": "3248139",
+    "fechaIngreso": "2024-08-01",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "284",
+    "nombre": "Blas Antonio",
+    "apellido": "Quintana Sanabria",
+    "cedula": "4030086",
+    "fechaIngreso": "2024-12-04",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "426",
+    "nombre": "Roberto",
+    "apellido": "Ovelar Martinez",
+    "cedula": "2278868",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "272",
+    "nombre": "Aldo Ramon",
+    "apellido": "Aranda Escobar",
+    "cedula": "3808041",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "476",
+    "nombre": "Silvio Domingo",
+    "apellido": "Candia Galeano",
+    "cedula": "2381079",
+    "fechaIngreso": "2020-02-18",
+    "sector": "Carga y Reparto",
+    "grupo": "10"
+  },
+  {
+    "legajo": "22",
+    "nombre": "Orlando David",
+    "apellido": "Gonzalez",
+    "cedula": "4056734",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "45",
+    "nombre": "Rony Cesar",
+    "apellido": "Rojas Rojas",
+    "cedula": "6936293",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "49",
+    "nombre": "Edgar Javier",
+    "apellido": "Villalba Vera",
+    "cedula": "3679496",
+    "fechaIngreso": "2018-11-16",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "62",
+    "nombre": "Diego Arnaldo",
+    "apellido": "Jara Martinez",
+    "cedula": "6661695",
+    "fechaIngreso": "2024-03-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "102",
+    "nombre": "Miguel Angel Ramon",
+    "apellido": "Gonzalez Caceres",
+    "cedula": "2214028",
+    "fechaIngreso": "2023-04-03",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "280",
+    "nombre": "Aldo David",
+    "apellido": "Cuevas Villalba",
+    "cedula": "7475050",
+    "fechaIngreso": "2025-05-26",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "300",
+    "nombre": "Tadeo Andres",
+    "apellido": "Aranda Cañete",
+    "cedula": "7349375",
+    "fechaIngreso": "2017-11-17",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "412",
+    "nombre": "Milciades Antonio",
+    "apellido": "Caceres",
+    "cedula": "4552450",
+    "fechaIngreso": "2019-07-16",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "460",
+    "nombre": "Osvaldo Ramon",
+    "apellido": "Candia Sosa",
+    "cedula": "5784796",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "76",
+    "nombre": "Juan Carlos",
+    "apellido": "Aranda Aranda",
+    "cedula": "3591815",
+    "fechaIngreso": "2019-02-01",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "358",
+    "nombre": "Luis Fernando",
+    "apellido": "Giménez Vega",
+    "cedula": "6585169",
+    "fechaIngreso": "2019-12-19",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "518",
+    "nombre": "Juan Sebastian",
+    "apellido": "Benitez Almada",
+    "cedula": "7358179",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "535",
+    "nombre": "Marcos",
+    "apellido": "Mendiola Vallejos",
+    "cedula": "6195579",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "562",
+    "nombre": "Enzo Antonio",
+    "apellido": "Sanabria Haudenchild",
+    "cedula": "6098460",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "577",
+    "nombre": "Christian Andres",
+    "apellido": "Aguilar Bento",
+    "cedula": "4831725",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "271",
+    "nombre": "Aldo Toribio",
+    "apellido": "Ocampos Aguilar",
+    "cedula": "4862092",
+    "fechaIngreso": "2019-10-11",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "51",
+    "nombre": "Vicente Javier",
+    "apellido": "Jimenez Galeano",
+    "cedula": "1542112",
+    "fechaIngreso": "2019-02-20",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "123",
+    "nombre": "Augusto Fabian",
+    "apellido": "Ferreira",
+    "cedula": "7033867",
+    "fechaIngreso": "2023-09-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "218",
+    "nombre": "Hector Javier",
+    "apellido": "Aranda Candia",
+    "cedula": "4890035",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "219",
+    "nombre": "Oscar Semion",
+    "apellido": "Aquino Bogado",
+    "cedula": "3825761",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "262",
+    "nombre": "Andres",
+    "apellido": "Acosta Candia",
+    "cedula": "5241310",
+    "fechaIngreso": "2020-08-12",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "313",
+    "nombre": "Guido Ricardo",
+    "apellido": "Arzamendia Morel",
+    "cedula": "6543936",
+    "fechaIngreso": "2019-02-11",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "403",
+    "nombre": "Oscar Daniel",
+    "apellido": "Villalba",
+    "cedula": "2114647",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "447",
+    "nombre": "Estanislaa",
+    "apellido": "Busto Brizueña",
+    "cedula": "6208083",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "155",
+    "nombre": "Primo Cesar",
+    "apellido": "Aveiro",
+    "cedula": "2365915",
+    "fechaIngreso": "2024-10-08",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "11",
+    "nombre": "Silvio Concepcion",
+    "apellido": "Candia Galeano",
+    "cedula": "2381079",
+    "fechaIngreso": "2020-02-18",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "96",
+    "nombre": "Marcos",
+    "apellido": "Fleitas Candia",
+    "cedula": "5554789",
+    "fechaIngreso": "2020-05-08",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "17",
+    "nombre": "Nildo Junior",
+    "apellido": "Lugo Ferreira",
+    "cedula": "5441340",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "63",
+    "nombre": "Reinaldo",
+    "apellido": "Ferreira Mendez",
+    "cedula": "3900316",
+    "fechaIngreso": "2024-03-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "222",
+    "nombre": "Paulino",
+    "apellido": "Cubilla Mareco",
+    "cedula": "3991963",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "82",
+    "nombre": "Lorenzo Nicasio",
+    "apellido": "Candia Aguayo",
+    "cedula": "1117416",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "375",
+    "nombre": "Junior David",
+    "apellido": "Rotela Mendoza",
+    "cedula": "5335002",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "132",
+    "nombre": "Clemente",
+    "apellido": "Caballero Pineda",
+    "cedula": "1266011",
+    "fechaIngreso": "2017-09-25",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "413",
+    "nombre": "Adriano",
+    "apellido": "Romero Paredes",
+    "cedula": "2933723",
+    "fechaIngreso": "2024-02-26",
+    "sector": "Mantenimiento",
+    "grupo": "10"
+  },
+  {
+    "legajo": "73",
+    "nombre": "Rosa Evangelista",
+    "apellido": "Chavez Villalba",
+    "cedula": "1824778",
+    "fechaIngreso": "2022-09-05",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "133",
+    "nombre": "Julio Cesar",
+    "apellido": "Vallejos Bogado",
+    "cedula": "6613342",
+    "fechaIngreso": "2018-03-08",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "135",
+    "nombre": "Victor Manuel",
+    "apellido": "Ibarrola Ortega",
+    "cedula": "1171623",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "147",
+    "nombre": "Marlene Elizabeth",
+    "apellido": "Mandari Vera",
+    "cedula": "5280200",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "247",
+    "nombre": "Perla",
+    "apellido": "Navarro Nuñez",
+    "cedula": "5360125",
+    "fechaIngreso": "2020-04-20",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "255",
+    "nombre": "Alejandro",
+    "apellido": "Gomez Mora",
+    "cedula": "5004007",
+    "fechaIngreso": "2025-10-22",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "258",
+    "nombre": "Cesar Ivan",
+    "apellido": "Aveiro Bogado",
+    "cedula": "5417471",
+    "fechaIngreso": "2017-04-20",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "399",
+    "nombre": "Venancio Antonio",
+    "apellido": "Centurion Roman",
+    "cedula": "3953740",
+    "fechaIngreso": "2022-06-30",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "409",
+    "nombre": "Mariela",
+    "apellido": "Paredes Morinigo",
+    "cedula": "5647464",
+    "fechaIngreso": "2025-09-02",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "475",
+    "nombre": "Blanca Lia Araceli",
+    "apellido": "Neirot Rojas",
+    "cedula": "5218843",
+    "fechaIngreso": "2024-05-23",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "496",
+    "nombre": "Gabriela Jazmin",
+    "apellido": "Benitez Serafini",
+    "cedula": "4913194",
+    "fechaIngreso": "2023-03-13",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "586",
+    "nombre": "Ricardo Alfredo",
+    "apellido": "Rolon Aquino",
+    "cedula": "5329740",
+    "fechaIngreso": "2025-07-07",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "592",
+    "nombre": "Alfredo Rafael",
+    "apellido": "Marin Gonzalez",
+    "cedula": "5688255",
+    "fechaIngreso": "2026-04-06",
+    "sector": "Control de Calidad",
+    "grupo": "10"
+  },
+  {
+    "legajo": "21",
+    "nombre": "Nancy Ramona",
+    "apellido": "Castillo Monges",
+    "cedula": "3532800",
+    "fechaIngreso": "2020-01-06",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "29",
+    "nombre": "Javier Ezequiel",
+    "apellido": "Gonzalez",
+    "cedula": "3674368",
+    "fechaIngreso": "2019-09-05",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "41",
+    "nombre": "Eudes Basilio",
+    "apellido": "Palacios Paredes",
+    "cedula": "4933936",
+    "fechaIngreso": "2025-03-01",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "60",
+    "nombre": "Concepcion Mabel",
+    "apellido": "Villalba",
+    "cedula": "2202027",
+    "fechaIngreso": "2018-10-15",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "65",
+    "nombre": "Jorge Gabriel",
+    "apellido": "Miranda Gabaglio",
+    "cedula": "3479056",
+    "fechaIngreso": "2018-07-27",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "83",
+    "nombre": "Griselda Elizabeth",
+    "apellido": "Sosa Delgado",
+    "cedula": "5314418",
+    "fechaIngreso": "2024-01-09",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "87",
+    "nombre": "Leandro",
+    "apellido": "Villalba Benitez",
+    "cedula": "5787418",
+    "fechaIngreso": "2025-04-03",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "96",
+    "nombre": "Willian",
+    "apellido": "Fleitas Candia",
+    "cedula": "5554789",
+    "fechaIngreso": "2020-05-08",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "97",
+    "nombre": "Nadia",
+    "apellido": "Schirmacher",
+    "cedula": "4890915",
+    "fechaIngreso": "2019-08-05",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "110",
+    "nombre": "Richard Ivan",
+    "apellido": "Vera Sanabria",
+    "cedula": "5494987",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "144",
+    "nombre": "Ronaldo",
+    "apellido": "Palacios Rivas",
+    "cedula": "4692005",
+    "fechaIngreso": "2018-10-15",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "155",
+    "nombre": "Primo Cesar",
+    "apellido": "Aveiro",
+    "cedula": "2365915",
+    "fechaIngreso": "2024-10-08",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "290",
+    "nombre": "Gladys Noemi",
+    "apellido": "Benitez Centurion",
+    "cedula": "3805880",
+    "fechaIngreso": "2023-09-04",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "306",
+    "nombre": "Carlos Dario",
+    "apellido": "Ruiz Aranda",
+    "cedula": "1196937",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "331",
+    "nombre": "Jose Carlos",
+    "apellido": "Caballero Gimenez",
+    "cedula": "4819197",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "344",
+    "nombre": "Bety Erna",
+    "apellido": "Luckmann Gallas",
+    "cedula": "3585425",
+    "fechaIngreso": "2025-03-03",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "385",
+    "nombre": "Arnold Jesus",
+    "apellido": "Martinez Montiel",
+    "cedula": "5357604",
+    "fechaIngreso": "2025-03-19",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "433",
+    "nombre": "Nathalia Soledad",
+    "apellido": "Vera Patiño",
+    "cedula": "5196705",
+    "fechaIngreso": "2021-08-02",
+    "sector": "Secretaría",
+    "grupo": "10"
+  },
+  {
+    "legajo": "81",
+    "nombre": "Francisco Javier",
+    "apellido": "Benitez",
+    "cedula": "6689088",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "90",
+    "nombre": "Carlos Vicente",
+    "apellido": "Bogado Marecos",
+    "cedula": "4348407",
+    "fechaIngreso": "2018-05-18",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "95",
+    "nombre": "Angel Gabriel",
+    "apellido": "Nuñez Candia",
+    "cedula": "5989566",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "128",
+    "nombre": "Juan Gabriel",
+    "apellido": "Romero Servian",
+    "cedula": "4477414",
+    "fechaIngreso": "2022-03-02",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "136",
+    "nombre": "Jose Rodolfo",
+    "apellido": "Duarte",
+    "cedula": "7062221",
+    "fechaIngreso": "2022-04-27",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "146",
+    "nombre": "Luis Miguel",
+    "apellido": "Alvarez Fleitas",
+    "cedula": "5206069",
+    "fechaIngreso": "2025-03-05",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "148",
+    "nombre": "Milciades",
+    "apellido": "Caceres Yrala",
+    "cedula": "5983738",
+    "fechaIngreso": "2025-02-15",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "172",
+    "nombre": "Juan Carlos",
+    "apellido": "Dominguez Esteche",
+    "cedula": "3795386",
+    "fechaIngreso": "2025-03-04",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "195",
+    "nombre": "Juan Esteban",
+    "apellido": "Ferreira Maidana",
+    "cedula": "6358447",
+    "fechaIngreso": "2020-07-16",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "210",
+    "nombre": "Francisco",
+    "apellido": "Candia Bogado",
+    "cedula": "4238813",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "215",
+    "nombre": "Agustin",
+    "apellido": "Martinez Paredes",
+    "cedula": "3626942",
+    "fechaIngreso": "2018-12-19",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "263",
+    "nombre": "Juan Dario",
+    "apellido": "Rodriguez Benitez",
+    "cedula": "4630715",
+    "fechaIngreso": "2023-04-10",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "297",
+    "nombre": "Jose Miguel",
+    "apellido": "Martinez Segovia",
+    "cedula": "3523447",
+    "fechaIngreso": "2025-05-05",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "302",
+    "nombre": "Carlos Ruben",
+    "apellido": "Amarilla Vera",
+    "cedula": "3863435",
+    "fechaIngreso": "2020-07-20",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "315",
+    "nombre": "Juan De Dios",
+    "apellido": "Escobar Rotela",
+    "cedula": "5813078",
+    "fechaIngreso": "2018-05-11",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "317",
+    "nombre": "Angel Albino",
+    "apellido": "Cuevas Caballero",
+    "cedula": "7311992",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "325",
+    "nombre": "Tito Miguel",
+    "apellido": "Mendiola Maidana",
+    "cedula": "4864565",
+    "fechaIngreso": "2025-03-04",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "354",
+    "nombre": "Derlis Eduardo",
+    "apellido": "Argaña Chena",
+    "cedula": "4229695",
+    "fechaIngreso": "2020-04-17",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "373",
+    "nombre": "Deanico Catalino",
+    "apellido": "Garcete Gonzalez",
+    "cedula": "2963223",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "378",
+    "nombre": "Joel Adrian",
+    "apellido": "Mendez Aveiro",
+    "cedula": "5811449",
+    "fechaIngreso": "2023-03-06",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "425",
+    "nombre": "Bernardino",
+    "apellido": "Leon Urunaga",
+    "cedula": "1828297",
+    "fechaIngreso": "2023-05-05",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "449",
+    "nombre": "Gustavo Ariel",
+    "apellido": "Escobar Almada",
+    "cedula": "8086129",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "500",
+    "nombre": "Jorge Valentin",
+    "apellido": "Escobar Caceres",
+    "cedula": "4809752",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "527",
+    "nombre": "Alcides Adalberto",
+    "apellido": "Candia Fernandez",
+    "cedula": "5645873",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "566",
+    "nombre": "Adan Javier",
+    "apellido": "Riquelme Jara",
+    "cedula": "3732398",
+    "fechaIngreso": "2025-02-14",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "573",
+    "nombre": "Fernando Fabian",
+    "apellido": "Arzamendia Morel",
+    "cedula": "6668884",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Exportación",
+    "grupo": "10"
+  },
+  {
+    "legajo": "277",
+    "nombre": "Juan Carlos",
+    "apellido": "Morel Chena",
+    "cedula": "2143799",
+    "fechaIngreso": "2019-11-08",
+    "sector": "Control y Vigilancia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "351",
+    "nombre": "Aureano",
+    "apellido": "Gonzalez Machain",
+    "cedula": "1048149",
+    "fechaIngreso": "2020-01-06",
+    "sector": "Control y Vigilancia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "583",
+    "nombre": "Nestor Damian",
+    "apellido": "Ozuna Armoa",
+    "cedula": "3248139",
+    "fechaIngreso": "2024-08-01",
+    "sector": "Control y Vigilancia",
+    "grupo": "10"
+  },
+  {
+    "legajo": "66",
+    "nombre": "Angel Daniel",
+    "apellido": "Aquino Bogado",
+    "cedula": "6277086",
+    "fechaIngreso": "2023-07-06",
+    "sector": "Informática",
+    "grupo": "10"
+  },
+  {
+    "legajo": "451",
+    "nombre": "Edgar Manuel",
+    "apellido": "Farias Martinez",
+    "cedula": "3407601",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Informática",
+    "grupo": "10"
+  },
+  {
+    "legajo": "48",
+    "nombre": "Derlis",
+    "apellido": "Torres Montiel",
+    "cedula": "5177737",
+    "fechaIngreso": "2023-12-01",
+    "sector": "Compras",
+    "grupo": "10"
+  },
+  {
+    "legajo": "157",
+    "nombre": "Nestor Ariel",
+    "apellido": "Bogado Mendez",
+    "cedula": "4001137",
+    "fechaIngreso": "2022-03-30",
+    "sector": "Compras",
+    "grupo": "10"
+  },
+  {
+    "legajo": "322",
+    "nombre": "Carlos Rodrigo",
+    "apellido": "Caballero Gimenez",
+    "cedula": "4819135",
+    "fechaIngreso": "2020-08-17",
+    "sector": "Compras",
+    "grupo": "10"
+  },
+  {
+    "legajo": "419",
+    "nombre": "Fredy Ramon",
+    "apellido": "Rotela Candia",
+    "cedula": "5995601",
+    "fechaIngreso": "2023-07-12",
+    "sector": "Compras",
+    "grupo": "10"
+  },
+  {
+    "legajo": "450",
+    "nombre": "Enrique Rene",
+    "apellido": "Riquelme Rojas",
+    "cedula": "5415422",
+    "fechaIngreso": "2018-04-27",
+    "sector": "Compras",
+    "grupo": "10"
+  },
+  {
+    "legajo": "18",
+    "nombre": "Pablo",
+    "apellido": "Giménez Ramírez",
+    "cedula": "6121767",
+    "fechaIngreso": "2020-01-20",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "39",
+    "nombre": "Andrea Beatriz",
+    "apellido": "Fretes",
+    "cedula": "3401636",
+    "fechaIngreso": "2021-04-19",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "139",
+    "nombre": "Sergio Daniel",
+    "apellido": "Leguizamon Leguizamon",
+    "cedula": "7483070",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "200",
+    "nombre": "Juan Manuel",
+    "apellido": "Nuñez Matto",
+    "cedula": "4268848",
+    "fechaIngreso": "2023-12-27",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "242",
+    "nombre": "Victoria Nieves",
+    "apellido": "Ojeda",
+    "cedula": "1071842",
+    "fechaIngreso": "2017-12-18",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "307",
+    "nombre": "Andrea Maria",
+    "apellido": "Mereles Falcon",
+    "cedula": "5505904",
+    "fechaIngreso": "2022-04-27",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "349",
+    "nombre": "Liz Carolina",
+    "apellido": "Gimenez Aveiro",
+    "cedula": "4038460",
+    "fechaIngreso": "2020-02-18",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "383",
+    "nombre": "Epifanio",
+    "apellido": "Brizueña Ortiz",
+    "cedula": "4294438",
+    "fechaIngreso": "2024-06-04",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "389",
+    "nombre": "Mario Wilfrido",
+    "apellido": "Mencia Amarilla",
+    "cedula": "3682797",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "528",
+    "nombre": "David Natanael",
+    "apellido": "Noguera Dure",
+    "cedula": "5663556",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Limpieza General",
+    "grupo": "10"
+  },
+  {
+    "legajo": "44",
+    "nombre": "Wilson",
+    "apellido": "Gimenez Ojeda",
+    "cedula": "4891339",
+    "fechaIngreso": "2019-01-11",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "151",
+    "nombre": "Carlos Gustavo",
+    "apellido": "Florenciani Servin",
+    "cedula": "4869566",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "161",
+    "nombre": "Richart Daniel",
+    "apellido": "Segovia Rodriguez",
+    "cedula": "6060353",
+    "fechaIngreso": "2018-06-15",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "179",
+    "nombre": "Atilio Daniel",
+    "apellido": "Villamayor Soares",
+    "cedula": "2847051",
+    "fechaIngreso": "2020-10-15",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "216",
+    "nombre": "Elvio",
+    "apellido": "Torres",
+    "cedula": "3237431",
+    "fechaIngreso": "2022-05-03",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "224",
+    "nombre": "Aldo Andres",
+    "apellido": "Guayuan Penayo",
+    "cedula": "4531064",
+    "fechaIngreso": "2023-08-07",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "227",
+    "nombre": "Marcos Gustavo",
+    "apellido": "Candia Gomez",
+    "cedula": "2152717",
+    "fechaIngreso": "2025-07-02",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "233",
+    "nombre": "Victor Manuel",
+    "apellido": "Ferreira Mendez",
+    "cedula": "3547281",
+    "fechaIngreso": "2017-03-07",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "260",
+    "nombre": "Cesar Teonilo",
+    "apellido": "Penayo Guayuan",
+    "cedula": "5031167",
+    "fechaIngreso": "2022-04-04",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "269",
+    "nombre": "Claudelino",
+    "apellido": "Mancuello Otazu",
+    "cedula": "4002539",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "275",
+    "nombre": "Cesar Egidio",
+    "apellido": "Galeano Galeano",
+    "cedula": "2944641",
+    "fechaIngreso": "2024-06-03",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "282",
+    "nombre": "Ceveriano",
+    "apellido": "Bogado Aguayo",
+    "cedula": "2354040",
+    "fechaIngreso": "2019-04-29",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "301",
+    "nombre": "Rodrigo Andres",
+    "apellido": "Candia Torres",
+    "cedula": "3887922",
+    "fechaIngreso": "2017-12-13",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "336",
+    "nombre": "Lider",
+    "apellido": "Alvarez Almiron",
+    "cedula": "4856233",
+    "fechaIngreso": "2019-08-16",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "339",
+    "nombre": "Venancio",
+    "apellido": "Pesoa Acevedo",
+    "cedula": "5825893",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "381",
+    "nombre": "Gustavo",
+    "apellido": "Chena Alegre",
+    "cedula": "5720321",
+    "fechaIngreso": "2017-04-20",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "414",
+    "nombre": "Derlis Gerardo",
+    "apellido": "Palacios Torres",
+    "cedula": "5417138",
+    "fechaIngreso": "2018-04-27",
+    "sector": "Cuarteo",
+    "grupo": "10"
+  },
+  {
+    "legajo": "25",
+    "nombre": "Samuel Adrian",
+    "apellido": "Maciel Medina",
+    "cedula": "5143687",
+    "fechaIngreso": "2020-08-13",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "50",
+    "nombre": "Edgar Antonio",
+    "apellido": "Spelt Aveiro",
+    "cedula": "940179",
+    "fechaIngreso": "2018-08-17",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "80",
+    "nombre": "Cristian Ramon",
+    "apellido": "Acosta Portillo",
+    "cedula": "3748917",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "396",
+    "nombre": "Francisco Martin",
+    "apellido": "Gonzalez Medina",
+    "cedula": "1814485",
+    "fechaIngreso": "2020-09-11",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "512",
+    "nombre": "Juan Jose Daniel",
+    "apellido": "Gimenez Schaerer",
+    "cedula": "7338609",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "529",
+    "nombre": "Nelson Gustavo",
+    "apellido": "Ayala Gimenez",
+    "cedula": "5897617",
+    "fechaIngreso": "2026-03-06",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "550",
+    "nombre": "Miguel Angel",
+    "apellido": "Almeida Mencia",
+    "cedula": "5555807",
+    "fechaIngreso": "2025-10-15",
+    "sector": "Grasería",
+    "grupo": "10"
+  },
+  {
+    "legajo": "15",
+    "nombre": "Flaviano Floro",
+    "apellido": "Amarilla Coronel",
+    "cedula": "1808271",
+    "fechaIngreso": "2017-05-19",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "55",
+    "nombre": "Victor Hugo",
+    "apellido": "Amarilla Matto",
+    "cedula": "4636376",
+    "fechaIngreso": "2017-10-12",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "57",
+    "nombre": "Alberto",
+    "apellido": "Dominguez Caballero",
+    "cedula": "5994801",
+    "fechaIngreso": "2023-02-13",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "167",
+    "nombre": "Carmelo",
+    "apellido": "Caballero Corrales",
+    "cedula": "4737019",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "234",
+    "nombre": "Edgar Sebastian",
+    "apellido": "Rios",
+    "cedula": "6753219",
+    "fechaIngreso": "2026-04-10",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "348",
+    "nombre": "Gustavo Alcides",
+    "apellido": "Miranda Recalde",
+    "cedula": "5331273",
+    "fechaIngreso": "2023-04-03",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "501",
+    "nombre": "Joel",
+    "apellido": "Valenzuela",
+    "cedula": "7177636",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "539",
+    "nombre": "Blas Ariel",
+    "apellido": "Sanabria Paredes",
+    "cedula": "7370241",
+    "fechaIngreso": "2023-07-12",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "546",
+    "nombre": "Nestor Damian",
+    "apellido": "Burgos Vargas",
+    "cedula": "6276755",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "568",
+    "nombre": "Leonardo Javier",
+    "apellido": "Bogado Almiron",
+    "cedula": "4218445",
+    "fechaIngreso": "2024-07-02",
+    "sector": "Saladero",
+    "grupo": "10"
+  },
+  {
+    "legajo": "137",
+    "nombre": "Jorge Alberto",
+    "apellido": "López Acosta",
+    "cedula": "4843410",
+    "fechaIngreso": "2020-01-20",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "198",
+    "nombre": "Julian",
+    "apellido": "Villalba Benitez",
+    "cedula": "6577813",
+    "fechaIngreso": "2018-04-18",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "394",
+    "nombre": "Miguel Geronimo",
+    "apellido": "Camino Gonzalez",
+    "cedula": "5322396",
+    "fechaIngreso": "2022-12-05",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "478",
+    "nombre": "Ignacio",
+    "apellido": "Mandari",
+    "cedula": "2364110",
+    "fechaIngreso": "2018-01-05",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "545",
+    "nombre": "Gabriel Matias",
+    "apellido": "Dengues Gimenez",
+    "cedula": "5660474",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "578",
+    "nombre": "Diego Fernando",
+    "apellido": "Vera Benitez",
+    "cedula": "4643458",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Venta Local - Cajas",
+    "grupo": "10"
+  },
+  {
+    "legajo": "53",
+    "nombre": "Erwin Adolfo",
+    "apellido": "Bogado Mendez",
+    "cedula": "6185458",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "111",
+    "nombre": "Richard",
+    "apellido": "Duarte Gutierres",
+    "cedula": "5458119",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "183",
+    "nombre": "Justo Damian",
+    "apellido": "Centurion Mencia",
+    "cedula": "6353927",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "229",
+    "nombre": "Luis Alberto",
+    "apellido": "Gimenez Ramirez",
+    "cedula": "7200385",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "380",
+    "nombre": "Gabriel Osmar",
+    "apellido": "Medina Mendez",
+    "cedula": "5925856",
+    "fechaIngreso": "2023-04-18",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "382",
+    "nombre": "Ricardo Benjamin",
+    "apellido": "Segovia Gomez",
+    "cedula": "7575217",
+    "fechaIngreso": "2020-02-18",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "488",
+    "nombre": "Jose Enrique",
+    "apellido": "Cespedes Pinto",
+    "cedula": "6309829",
+    "fechaIngreso": "2025-01-10",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "493",
+    "nombre": "Alejandro",
+    "apellido": "Ojeda Irala",
+    "cedula": "6234795",
+    "fechaIngreso": "2025-07-15",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "513",
+    "nombre": "Isabelino Ramon",
+    "apellido": "Ojeda Dominguez",
+    "cedula": "5292842",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "582",
+    "nombre": "Juan Tobias",
+    "apellido": "Fernandez Bogado",
+    "cedula": "6848806",
+    "fechaIngreso": "2024-11-04",
+    "sector": "Limpieza Primer Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "10",
+    "nombre": "Agustin",
+    "apellido": "Leon",
+    "cedula": "2127096",
+    "fechaIngreso": "2023-07-12",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "99",
+    "nombre": "Felix Estanislao",
+    "apellido": "Lopez Palacios",
+    "cedula": "4802097",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "208",
+    "nombre": "Pablo Moises",
+    "apellido": "Melgarejo Armoa",
+    "cedula": "5772724",
+    "fechaIngreso": "2023-11-15",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "221",
+    "nombre": "Ever Ivan",
+    "apellido": "Gonzalez Valdovinos",
+    "cedula": "8064261",
+    "fechaIngreso": "2025-04-10",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "250",
+    "nombre": "Derlis Junior",
+    "apellido": "Amarilla Lopez",
+    "cedula": "6864440",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "311",
+    "nombre": "Marco Antonio",
+    "apellido": "Sanabria Espinola",
+    "cedula": "6507308",
+    "fechaIngreso": "2023-11-15",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "509",
+    "nombre": "Hugo Fidel",
+    "apellido": "Mendez",
+    "cedula": "4633484",
+    "fechaIngreso": "2024-02-08",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "534",
+    "nombre": "Elias Gusman",
+    "apellido": "Acosta Ayala",
+    "cedula": "7613293",
+    "fechaIngreso": "2023-06-20",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  },
+  {
+    "legajo": "538",
+    "nombre": "Oscar David",
+    "apellido": "Amarilla Matto",
+    "cedula": "6938165",
+    "fechaIngreso": "2024-04-22",
+    "sector": "Limpieza Segundo Turno",
+    "grupo": "10"
+  }
+]
