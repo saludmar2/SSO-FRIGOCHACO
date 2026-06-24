@@ -1,0 +1,114 @@
+{
+  "entities": {
+    "Actividad": {
+      "title": "Actividad",
+      "description": "Registro de actividades de seguridad",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "fecha": { "type": "string" },
+        "hora": { "type": "string" },
+        "texto": { "type": "string" },
+        "area": { "type": "string" },
+        "foto": { "type": "string" }
+      },
+      "required": ["id", "fecha", "texto"]
+    },
+    "Desvio": {
+      "title": "Desvio",
+      "description": "Desvío de seguridad detectado",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "fecha": { "type": "string" },
+        "numero": { "type": "string" },
+        "area": { "type": "string" },
+        "tipo": { "type": "string" },
+        "desc": { "type": "string" },
+        "riesgos": { "type": "string" },
+        "prioridad": { "type": "string" },
+        "fechaLimite": { "type": "string" },
+        "resp": { "type": "string" },
+        "sol": { "type": "string" },
+        "obs": { "type": "string" },
+        "foto": { "type": "string" },
+        "estado": { "type": "string" },
+        "solucionFecha": { "type": "string" },
+        "solucionResp": { "type": "string" },
+        "solucionDesc": { "type": "string" },
+        "solucionFoto": { "type": "string" }
+      },
+      "required": ["id", "fecha", "area", "tipo", "desc"]
+    },
+    "SaludRegistro": {
+      "title": "SaludRegistro",
+      "description": "Registro de atención o control de salud ocupacional",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "empleadoId": { "type": "number" },
+        "empleadoNombre": { "type": "string" },
+        "fecha": { "type": "string" },
+        "hora": { "type": "string" },
+        "motivo": { "type": "string" },
+        "sintomas": { "type": "string" },
+        "diagnostico": { "type": "string" },
+        "tratamiento": { "type": "string" },
+        "reposo": { "type": "string" },
+        "diasReposo": { "type": "number" },
+        "derivado": { "type": "string" },
+        "lugarDerivacion": { "type": "string" },
+        "obs": { "type": "string" },
+        "atendidoPor": { "type": "string" }
+      },
+      "required": ["id", "empleadoId", "fecha", "motivo"]
+    },
+    "Inspeccion": {
+      "title": "Inspeccion",
+      "description": "Checklist de inspección general de seguridad",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "fecha": { "type": "string" },
+        "sector": { "type": "string" },
+        "tecnico": { "type": "string" },
+        "observaciones": { "type": "string" },
+        "respuestas": { "type": "object" },
+        "desviosAsociados": { "type": "object" }
+      },
+      "required": ["id", "fecha", "sector"]
+    },
+    "ObservacionDia": {
+      "title": "ObservacionDia",
+      "description": "Observaciones globales del día",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "observacionesDia": { "type": "string" }
+      },
+      "required": ["id", "observacionesDia"]
+    }
+  },
+  "firestore": {
+    "/actividades/{id}": {
+      "schema": "Actividad",
+      "description": "Colección de actividades registradas"
+    },
+    "/desvios/{id}": {
+      "schema": "Desvio",
+      "description": "Colección de desvíos detectados"
+    },
+    "/salud_registros/{id}": {
+      "schema": "SaludRegistro",
+      "description": "Colección de registros de salud"
+    },
+    "/inspecciones/{id}": {
+      "schema": "Inspeccion",
+      "description": "Colección de listas de verificación de seguridad"
+    },
+    "/observaciones_dia/{id}": {
+      "schema": "ObservacionDia",
+      "description": "Observación global por día o documento único"
+    }
+  }
+}

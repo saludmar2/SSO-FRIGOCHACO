@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny catch-all rule
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Allow read/write for collections used by our backend API proxy
+    match /actividades/{id} {
+      allow read, write: if true;
+    }
+
+    match /desvios/{id} {
+      allow read, write: if true;
+    }
+
+    match /salud_registros/{id} {
+      allow read, write: if true;
+    }
+
+    match /inspecciones/{id} {
+      allow read, write: if true;
+    }
+
+    match /observaciones_dia/{id} {
+      allow read, write: if true;
+    }
+  }
+}
