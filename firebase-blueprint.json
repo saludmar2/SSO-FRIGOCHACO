@@ -87,6 +87,34 @@
         "observacionesDia": { "type": "string" }
       },
       "required": ["id", "observacionesDia"]
+    },
+    "ChecklistMensual": {
+      "title": "ChecklistMensual",
+      "description": "Planificación mensual de checklist SSO",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "fecha": { "type": "string" },
+        "responsable": { "type": "string" },
+        "area": { "type": "string" },
+        "verificado": { "type": "boolean" },
+        "verificadoPor": { "type": "string" },
+        "fechaVerificacion": { "type": "string" }
+      },
+      "required": ["id", "fecha", "responsable", "area", "verificado"]
+    },
+    "Bioseguridad": {
+      "title": "Bioseguridad",
+      "description": "Formulario de Verificación de Bioseguridad (FOR-802-04)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "fecha": { "type": "string" },
+        "responsable": { "type": "string" },
+        "observaciones": { "type": "string" },
+        "respuestas": { "type": "object" }
+      },
+      "required": ["id", "fecha", "responsable", "respuestas"]
     }
   },
   "firestore": {
@@ -109,6 +137,14 @@
     "/observaciones_dia/{id}": {
       "schema": "ObservacionDia",
       "description": "Observación global por día o documento único"
+    },
+    "/checklist_mensual/{id}": {
+      "schema": "ChecklistMensual",
+      "description": "Planificación y estado del checklist mensual de seguridad y salud ocupacional"
+    },
+    "/bioseguridad/{id}": {
+      "schema": "Bioseguridad",
+      "description": "Formularios de Verificación de Bioseguridad completados"
     }
   }
 }

@@ -26,5 +26,13 @@ service cloud.firestore {
     match /observaciones_dia/{id} {
       allow read, write: if true;
     }
+
+    match /checklist_mensual/{id} {
+      allow read, write: if true;
+    }
+
+    match /bioseguridad/{id} {
+      allow read, write: if true;
+    }
   }
 }
